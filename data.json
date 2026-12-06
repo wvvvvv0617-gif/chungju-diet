@@ -1,8 +1,8 @@
 {
   "weather": {
-    "temp": "15",
+    "temp": "10",
     "rain": "30",
-    "last_update": "2026-12-06 13:01"
+    "last_update": "2026-12-06 22:30"
   },
   "meals": {
     "월": {
@@ -151,7 +151,7 @@
       }
     }
   },
-  "target_date": "2026-12-06",
+  "target_date": "2026-12-07",
   "mealsByDate": {},
-  "is_weekend": true
+  "is_weekend": false
 }
