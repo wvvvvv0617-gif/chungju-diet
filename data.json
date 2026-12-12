@@ -1,157 +1,157 @@
 {
   "weather": {
-    "temp": "5",
-    "rain": "0",
-    "last_update": "2026-12-12 12:22"
+    "temp": "2",
+    "rain": "30",
+    "last_update": "2026-12-13 03:57"
   },
   "meals": {
     "월": {
       "date_text": "월요일",
-      "breakfast": "쌀밥\r, 들깨수제비국\r, 훈제오리김치볶음\r, 알감자구이\r, 요구르트\r, 깍두기",
-      "lunch": "나물비빔밥\r, &소고기볶음고추장\r, 유부된장국\r, 콩가루꿀호떡\r, 음료\r, 배추김치",
-      "dinner": "쌀밥\r, 북어미역국\r, 매콤돈육찜\r, 분홍소시지전\r, 음료\r, 배추김치",
+      "breakfast": "(간편식)",
+      "lunch": "잡곡밥\r, 참치김치찌개\r, 돈채버섯볶음\r, 매생이전\r, 치커리양상추샐러드\r, 깍두기",
+      "dinner": "(외부식)도시락",
       "nutrition": {
         "breakfast": {
-          "carbs": 100,
-          "protein": 14,
-          "fat": 8,
-          "sugar": 31,
-          "calories": 641
+          "carbs": 42,
+          "protein": 18,
+          "fat": 12,
+          "sugar": 5,
+          "calories": 462
         },
         "lunch": {
-          "carbs": 105,
-          "protein": 38,
-          "fat": 35,
-          "sugar": 43,
-          "calories": 1007
+          "carbs": 78,
+          "protein": 14,
+          "fat": 21,
+          "sugar": 12,
+          "calories": 648
         },
         "dinner": {
-          "carbs": 95,
-          "protein": 38,
-          "fat": 43,
-          "sugar": 22,
-          "calories": 1024
+          "carbs": 45,
+          "protein": 16,
+          "fat": 13,
+          "sugar": 5,
+          "calories": 468
         }
       }
     },
     "화": {
       "date_text": "화요일",
-      "breakfast": "쌀밥\r, 누룽지(숭늉)\r, 두부양념조림\r, 떡갈비스테이크\r, 청경채겉절이\r, 깍두기",
-      "lunch": "쌀밥\r, 봄동된장국\r, 돈육김치볶음\r, 잡채\r, 브로콜리흑임자무침\r, 깍두기",
-      "dinner": "쌀밥\r, 닭개장\r, 꽈리고추달걀장조림\r, 숙주무침\r, 음료\r, 배추김치",
+      "breakfast": "(간편식)",
+      "lunch": "온쫄면\r, 쌀밥\r, 고추장삼겹살구이\r, 파채콩나물무침\r, 배추김치",
+      "dinner": "돈육짜장덮밥\r, 달걀국\r, 탕수육\r, 핫도그\r, 배추김치",
       "nutrition": {
         "breakfast": {
-          "carbs": 92,
-          "protein": 37,
-          "fat": 31,
-          "sugar": 9,
-          "calories": 900
+          "carbs": 42,
+          "protein": 18,
+          "fat": 12,
+          "sugar": 5,
+          "calories": 462
         },
         "lunch": {
-          "carbs": 84,
-          "protein": 36,
-          "fat": 29,
-          "sugar": 14,
-          "calories": 847
+          "carbs": 90,
+          "protein": 18,
+          "fat": 13,
+          "sugar": 17,
+          "calories": 655
         },
         "dinner": {
-          "carbs": 92,
-          "protein": 38,
-          "fat": 24,
-          "sugar": 30,
-          "calories": 847
+          "carbs": 90,
+          "protein": 39,
+          "fat": 37,
+          "sugar": 11,
+          "calories": 953
         }
       }
     },
     "수": {
       "date_text": "수요일",
-      "breakfast": "쌀밥\r, 물만두국\r, 소고기그린빈스볶음\r, 느타리버섯볶음\r, 요구르트\r, 배추김치",
-      "lunch": "쌀밥\r, 맑은순두부국\r, 낙지주꾸미볶음\r, 시금치프리타타\r, 무생채무침\r, 배추김치",
-      "dinner": "쌀밥\r, 동태국\r, 고기산적채소볶음\r, 검은콩조림\r, 음료\r, 배추김치",
+      "breakfast": "(간편식)",
+      "lunch": "잡곡밥\r, 낙지배추국\r, 고등어구이/치즈떡갈비\r, 메추리알샐러드\r, 오이양파무침\r, 배추김치",
+      "dinner": "쌀밥\r, 어묵국\r, 돈육고추장볶음\r, 알감자구이\r, 음료\r, 배추김치",
       "nutrition": {
         "breakfast": {
-          "carbs": 109,
-          "protein": 38,
-          "fat": 32,
-          "sugar": 32,
-          "calories": 981
+          "carbs": 42,
+          "protein": 18,
+          "fat": 12,
+          "sugar": 5,
+          "calories": 462
         },
         "lunch": {
-          "carbs": 96,
-          "protein": 12,
+          "carbs": 89,
+          "protein": 17,
           "fat": 15,
-          "sugar": 13,
+          "sugar": 14,
           "calories": 662
         },
         "dinner": {
-          "carbs": 96,
-          "protein": 38,
-          "fat": 24,
-          "sugar": 32,
-          "calories": 872
+          "carbs": 103,
+          "protein": 30,
+          "fat": 20,
+          "sugar": 37,
+          "calories": 828
         }
       }
     },
     "목": {
       "date_text": "목요일",
-      "breakfast": "참치김치볶음덮밥\r, 맑은콩나물국\r, 달걀프라이\r, 도시락김\r, 음료",
-      "lunch": "소고기쌀국수\r, 쌀밥\r, 깐풍육\r, 음료\r, 배추김치",
-      "dinner": "쌀밥\r, 얼갈이된장국\r, 유자된장닭살볶음\r, 시금치나물\r, 감귤\r, 배추김치",
+      "breakfast": "(간편식)",
+      "lunch": "잡곡밥\r, 육개장\r, 유자된장닭구이\r, 부추양파무침\r, 음료\r, 배추김치",
+      "dinner": "쌀밥\r, 시금치된장국\r, 생선커틀릿\r, 꽈리고추달걀장조림\r, 도시락김\r, 배추김치",
       "nutrition": {
         "breakfast": {
-          "carbs": 102,
-          "protein": 12,
-          "fat": 11,
-          "sugar": 32,
-          "calories": 662
+          "carbs": 42,
+          "protein": 18,
+          "fat": 12,
+          "sugar": 5,
+          "calories": 462
         },
         "lunch": {
-          "carbs": 90,
-          "protein": 37,
-          "fat": 26,
-          "sugar": 24,
-          "calories": 842
+          "carbs": 99,
+          "protein": 32,
+          "fat": 24,
+          "sugar": 33,
+          "calories": 860
         },
         "dinner": {
-          "carbs": 85,
-          "protein": 31,
-          "fat": 22,
-          "sugar": 14,
-          "calories": 761
+          "carbs": 82,
+          "protein": 35,
+          "fat": 27,
+          "sugar": 11,
+          "calories": 814
         }
       }
     },
     "금": {
       "date_text": "금요일",
-      "breakfast": "쌀밥\r, 얼큰소고기무국\r, 돈육메추리알조림\r, 카레어묵볶음\r, 요구르트\r, 배추김치",
-      "lunch": "쌀밥\r, 홍합탕\r, 버섯소불고기\r, 고기완자전\r, 매콤감자조림\r, 배추김치",
-      "dinner": "하이라이스\r, 콩나물김치국\r, 오징어커틀릿\r, 음료",
+      "breakfast": "(간편식)",
+      "lunch": "잡곡밥\r, 조갯살미역국\r, 마파두부\r, 훈제오리볶음&쌈무\r, 청경채굴소스볶음\r, 배추김치",
+      "dinner": "햄김치볶음밥\r, 유부우동국\r, 너비아니구이\r, 달걀프라이",
       "nutrition": {
         "breakfast": {
-          "carbs": 96,
-          "protein": 32,
-          "fat": 25,
-          "sugar": 33,
-          "calories": 857
+          "carbs": 42,
+          "protein": 18,
+          "fat": 12,
+          "sugar": 5,
+          "calories": 462
         },
         "lunch": {
-          "carbs": 90,
-          "protein": 34,
-          "fat": 43,
-          "sugar": 14,
-          "calories": 982
+          "carbs": 82,
+          "protein": 13,
+          "fat": 9,
+          "sugar": 15,
+          "calories": 561
         },
         "dinner": {
-          "carbs": 61,
-          "protein": 16,
-          "fat": 14,
-          "sugar": 25,
-          "calories": 531
+          "carbs": 78,
+          "protein": 12,
+          "fat": 17,
+          "sugar": 14,
+          "calories": 599
         }
       }
     }
   },
-  "target_date": "2026-12-12",
+  "target_date": "2026-12-13",
   "mealsByDate": {},
   "is_weekend": true
 }
