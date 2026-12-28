@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": "-3",
-    "rain": "20",
-    "last_update": "2026-12-28 06:02"
+    "temp": "-1",
+    "rain": "30",
+    "last_update": "2026-12-28 10:05"
   },
   "meals": {
     "월": {
       "date_text": "월요일",
-      "breakfast": "(간편식)",
+      "breakfast": "(간편식)컵라면,에너지바,음료",
       "lunch": "잡곡밥\r, 돈육고추장찌개\r, 데리야끼닭살볶음\r, 브로콜리흑임자무침\r, 과일핫케이크\r, 배추김치",
       "dinner": "어묵김치우동\r, 구운주먹밥\r, 순살치킨&고추마요소스\r, 배추김치",
       "nutrition": {
         "breakfast": {
-          "carbs": 42,
-          "protein": 18,
-          "fat": 12,
-          "sugar": 5,
-          "calories": 462
+          "carbs": 100,
+          "protein": 14,
+          "fat": 14,
+          "sugar": 23,
+          "calories": 664
         },
         "lunch": {
           "carbs": 99,
@@ -36,16 +36,16 @@
     },
     "화": {
       "date_text": "화요일",
-      "breakfast": "(간편식)",
+      "breakfast": "(간편식)빵,에너지바,음료",
       "lunch": "잡곡밥\r, 동태국\r, 매운돼지갈비찜\r, 알감자구이\r, 청경채겉절이\r, 알타리김치",
       "dinner": "식단 없음",
       "nutrition": {
         "breakfast": {
-          "carbs": 42,
-          "protein": 18,
-          "fat": 12,
-          "sugar": 5,
-          "calories": 462
+          "carbs": 80,
+          "protein": 15,
+          "fat": 10,
+          "sugar": 30,
+          "calories": 569
         },
         "lunch": {
           "carbs": 85,
