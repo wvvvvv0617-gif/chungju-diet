@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": "-4",
-    "rain": "20",
-    "last_update": "2026-12-29 04:00"
+    "temp": "1",
+    "rain": "0",
+    "last_update": "2026-12-29 11:24"
   },
   "meals": {
     "월": {
       "date_text": "월요일",
-      "breakfast": "(간편식)컵라면,에너지바,음료",
+      "breakfast": "(간편식)컵라면(또는 컵밥),에너지바,음료",
       "lunch": "잡곡밥\r, 돈육고추장찌개\r, 데리야끼닭살볶음\r, 브로콜리흑임자무침\r, 과일핫케이크\r, 배추김치",
       "dinner": "어묵김치우동\r, 구운주먹밥\r, 순살치킨&고추마요소스\r, 배추김치",
       "nutrition": {
         "breakfast": {
-          "carbs": 100,
-          "protein": 14,
-          "fat": 14,
-          "sugar": 23,
-          "calories": 664
+          "carbs": 88,
+          "protein": 18,
+          "fat": 13,
+          "sugar": 26,
+          "calories": 659
         },
         "lunch": {
           "carbs": 99,
